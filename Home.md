@@ -9,7 +9,7 @@
 
 
 ## ３週間におけるフローについて
- - [1週目]()
+ - [1週目](https://github.com/ShinjukuPrementor/shinjuku-pre-mentor/wiki/1%E9%80%B1%E7%9B%AE)
  - [2週目]()
  - [3週目]()
 
