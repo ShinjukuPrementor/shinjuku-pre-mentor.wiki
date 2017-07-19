@@ -14,7 +14,10 @@
  - [3週目]()
 
 ## 過去問について
+過去2回分の過去問がありますので必ず学習を始める前にどんな形式なのかを知るためにも確認しておきましょう。
 
+ - [過去問1](http://qiita.com/Yama-to/private/e9e9397d94e37f60d844#3-rails%E8%AB%96%E8%BF%B0%E5%95%8F%E9%A1%8C)
+ - [過去問2](http://qiita.com/georgesekkie/private/e7de968034c9924a82f2)
 
 ## その他
  - [Tech::Campで働くに当たって必要書類の準備方法]()
