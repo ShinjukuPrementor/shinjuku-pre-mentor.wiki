@@ -10,8 +10,8 @@
 
 ## ３週間におけるフローについて
  - [1週目](https://github.com/ShinjukuPrementor/shinjuku-pre-mentor/wiki/1%E9%80%B1%E7%9B%AE)
- - [2週目]()
- - [3週目]()
+ - [2週目](https://github.com/ShinjukuPrementor/shinjuku-pre-mentor/wiki/2%E9%80%B1%E7%9B%AE)
+ - [3週目](https://github.com/ShinjukuPrementor/shinjuku-pre-mentor/wiki/3%E9%80%B1%E7%9B%AE)
 
 ## 過去問について
 過去2回分の過去問がありますので必ず学習を始める前にどんな形式なのかを知るためにも確認しておきましょう。
